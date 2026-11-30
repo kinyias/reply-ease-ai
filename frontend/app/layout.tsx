@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Be_Vietnam_Pro, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/providers";
@@ -45,6 +46,11 @@ export default function RootLayout({
       className={`${beVietnamPro.variable} ${geistMono.variable} h-full antialiased font-sans`}
     >
       <body className="min-h-full flex flex-col font-sans bg-background text-foreground">
+        <Script
+          src="https://kinyias-traffico.vercel.app/script.js"
+          data-website-id="0344b51d-61a4-4137-bd86-a84045bc6744"
+          strategy="afterInteractive"
+        />
         <Providers>
           <DemoBanner />
           {children}
