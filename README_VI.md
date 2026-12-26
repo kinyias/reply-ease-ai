@@ -21,7 +21,7 @@
 ---
 
 <div align="center">
-  <video src="./assets/reply-ease-ai.webm" autoplay loop muted playsinline width="100%"></video>
+  <img src="./assets/reply-ease-ai.avif" alt="ReplyEase AI Demo" width="100%" />
 </div>
 
 ---
