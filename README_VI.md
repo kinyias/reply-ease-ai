@@ -20,6 +20,12 @@
 
 ---
 
+<div align="center">
+  <video src="./assets/reply-ease-ai.webm" autoplay loop muted playsinline width="100%"></video>
+</div>
+
+---
+
 ## 📌 Giới thiệu Tổng quan
 
 **ReplyEase AI** là nền tảng SaaS hoàn chỉnh kết hợp sức mạnh của **Trí tuệ nhân tạo (AI)**, cơ chế tìm kiếm tăng cường truy xuất thông tin (**RAG - Retrieval-Augmented Generation**), công nghệ truyền tin tức thời **WebSockets** và **Widget nhúng đa nền tảng** để tự động hóa toàn bộ quy trình chăm sóc khách hàng, tư vấn sản phẩm, thu thập khách hàng tiềm năng (Leads), đặt lịch hẹn và xác nhận thanh toán tự động 24/7.

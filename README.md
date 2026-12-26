@@ -20,6 +20,12 @@ English &bull; [Tiếng Việt](README_VI.md)
 
 ---
 
+<div align="center">
+  <video src="./assets/reply-ease-ai.webm" autoplay loop muted playsinline width="100%"></video>
+</div>
+
+---
+
 ## 📌 Overview
 
 **ReplyEase AI** is a production-ready, full-stack AI SaaS platform designed to transform e-commerce and service businesses. It integrates **Retrieval-Augmented Generation (RAG)**, conversational AI powered by **Google Gemini**, real-time **WebSockets**, and an **embeddable website widget** to automate 24/7 sales consultations, customer inquiries, appointment bookings, and payment checkouts.
